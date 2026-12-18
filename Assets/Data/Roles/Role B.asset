@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5be8a386f8880c6f857b9023a6e1d53, type: 3}
   m_Name: Role B
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: White
-  m_Color: {r: 0.8627451, g: 0.8666667, b: 0.88235295, a: 1}
+  m_RoleName: Ingénieur
+  m_Color: {r: 0.878431, g: 0.537255, b: 0.258824, a: 1}
   m_IsHidden: 0
+  m_Icon: {fileID: 21300000, guid: 5b2d08c7bd404a63b21ddf48d6e0d853, type: 3}
+  m_Description: "Une fois par partie, remplace un outil manquant lors d'une réparation."
+  m_Tags: "Pont B, réparation, quart de jour"
+  m_Power: 4

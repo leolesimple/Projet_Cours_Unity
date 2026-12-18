@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5be8a386f8880c6f857b9023a6e1d53, type: 3}
   m_Name: Role A
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: Red
-  m_Color: {r: 0.7607843, g: 0.21176471, b: 0.08627451, a: 1}
+  m_RoleName: Pilote
+  m_Color: {r: 0.819608, g: 0.317647, b: 0.231373, a: 1}
   m_IsHidden: 0
+  m_Icon: {fileID: 21300000, guid: 60c56b3803d944a4aa7f3af6730dcdb0, type: 3}
+  m_Description: "Une fois par partie, annule la perte de temps d'une panne ratée."
+  m_Tags: "Pont A, réparation, quart de nuit"
+  m_Power: 9
